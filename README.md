@@ -27,14 +27,16 @@ Construyo **aplicaciones web ligeras** y **automatizaciones** que quitan trabajo
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-**Frontend**
+**Frontend y móvil**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![IndexedDB](https://img.shields.io/badge/IndexedDB-FFCA28?style=flat-square&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 **Backend y herramientas**
 
@@ -52,6 +54,7 @@ Construyo **aplicaciones web ligeras** y **automatizaciones** que quitan trabajo
 |---|---|---|
 | **[LinGoXiC](https://jeffgarrorojas.github.io)** | PWA para preparar las Pruebas Nacionales de Inglés del MEP. Sin backend, offline, IA con caché local | React 18 · Vite · IndexedDB · Gemini · PWA |
 | **[CoDexStuDy](https://github.com/JeffGarroRojas/CoDexStuDy)** | Asistente de estudio con repetición espaciada | TypeScript · PWA |
+| **[CoDeXSdY](https://github.com/JeffGarroRojas/CoDeXSdY)** | El mismo asistente de estudio, como app Flutter multiplataforma (Android, iOS, web) | Dart · Flutter · IA |
 | **[FSckDy](https://github.com/JeffGarroRojas/FSckDy)** | Repaso espaciado para la prueba DAM 2026 | TypeScript · PWA |
 | **[jeffer-codes](https://github.com/JeffGarroRojas/jeffer-codes)** | Servicios de automatización y scraping con Python | Python · HTML |
 
